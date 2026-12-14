@@ -11,4 +11,35 @@ Wymagania:
 
 Kolejność komunikatów: długość, wielka litera, cyfra, mała litera.
 
-Ten moduł nie ma jeszcze testów. Uruchom testy: node --test
+## Wprowadzone poprawki
+
+- Obsługa polskich znaków.
+- Walidacja typu danych.
+- Zastosowanie wyrażeń regularnych.
+- Dodanie 10 testów automatycznych.
+
+## Wyniki testów
+
+- Liczba testów: 10
+- Zaliczone: 10
+- Niezaliczone: 0
+- Wynik: 100%
+- Czas wykonania: 149,69 ms
+
+## Uruchomienie testów
+
+W folderze haslo wykonaj polecenie:
+
+    node --test haslo.test.js
+
+## Technologie
+
+- JavaScript
+- Node.js
+- Testy jednostkowe
+- Wyrażenia regularne
+
+## Ograniczenia
+
+Moduł sprawdza zgodność hasła z wymaganiami
+ćwiczenia, a nie jego pełne bezpieczeństwo.
