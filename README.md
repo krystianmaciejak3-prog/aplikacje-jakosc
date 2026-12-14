@@ -97,6 +97,12 @@ Projekt edukacyjny rozwijający kompetencje
 w zakresie QA, programowania i kontroli
 jakości oprogramowania.
 
+## Potwierdzenie wyników testów
+
+![Wyniki 30 zaliczonych testów](wyniki-testow.png)
+
+Wszystkie 30 testów zaliczono poprawnie.
+Liczba niezaliczonych testów: 0.
 
 ## Autor
 
