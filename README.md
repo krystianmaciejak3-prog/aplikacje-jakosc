@@ -39,30 +39,64 @@ Studiuję inżynierię mechatroniczną i rozwijam umiejętności programowania w
 Wykorzystanie programowania i sztucznej inteligencji w mechatronice, automatyce przemysłowej oraz systemach kontroli jakości.
 
 Projekty realizuję w ramach nauki, korzystając ze wsparcia narzędzi AI.
+## Wyniki testów automatycznych
 
-## Wyniki testów automatycznych – moduł zapisów
+| Moduł | Liczba testów | Zaliczone | Niezaliczone |
+|---|---:|---:|---:|
+| Zapisy na warsztaty | 10 | 10 | 0 |
+| Walidacja hasła | 10 | 10 | 0 |
+| Średnia ważona | 10 | 10 | 0 |
+| Łącznie | 30 | 30 | 0 |
 
-- Liczba testów: 10
-- Testy zaliczone: 10
-- Testy niezaliczone: 0
-- Skuteczność zaliczenia testów: 100%
-- Czas wykonania: 161,85 ms
+- Wynik testów: 100%
+- Czas wykonania: 321,26 ms
+- Liczba nowych testów: 22
+- Środowisko testowe: Node.js
 
 ## Wprowadzone poprawki
 
-- Zabezpieczenie przed przekroczeniem limitu miejsc.
-- Blokada podwójnego zapisu uczestnika.
-- Walidacja nieprawidłowego limitu miejsc.
-- Rozszerzenie zestawu testów z 7 do 10.
+### Zapisy na warsztaty
+- Kontrola limitu miejsc.
+- Blokada podwójnego zapisu.
+- Walidacja danych.
 
-## Uruchomienie testów
+### Walidacja hasła
+- Obsługa polskich znaków.
+- Sprawdzanie typu danych.
+- Zastosowanie wyrażeń regularnych.
 
-Polecenie w terminalu:
+### Średnia ważona
+- Poprawa wzoru matematycznego.
+- Walidacja ocen i wag.
+- Obsługa błędnych danych i wyjątków.
 
-        node --test zapisy/zapisy.test.js
+## Uruchomienie wszystkich testów
 
-Wszystkie 10 testów zakończyło się poprawnie.
-Testy wykonano lokalnie w środowisku Node.js.
+W głównym folderze projektu wykonaj polecenie:
+
+    node --test
+
+## Umiejętności rozwijane w projekcie
+
+- JavaScript i Node.js.
+- Testowanie jednostkowe.
+- Wykrywanie i poprawianie błędów.
+- Analiza przypadków granicznych.
+- Walidacja danych wejściowych.
+- Dokumentacja techniczna.
+- Git i GitHub.
+- Programowanie ze wsparciem AI.
+
+## Podsumowanie
+
+Wszystkie 30 testów automatycznych zostało
+zaliczonych. Wyniki potwierdzają poprawność
+działania w zakresie sprawdzonych przypadków.
+
+Projekt edukacyjny rozwijający kompetencje
+w zakresie QA, programowania i kontroli
+jakości oprogramowania.
+
 
 ## Autor
 
