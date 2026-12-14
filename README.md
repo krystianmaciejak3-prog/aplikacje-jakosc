@@ -40,6 +40,30 @@ Wykorzystanie programowania i sztucznej inteligencji w mechatronice, automatyce 
 
 Projekty realizuję w ramach nauki, korzystając ze wsparcia narzędzi AI.
 
+## Wyniki testów automatycznych – moduł zapisów
+
+- Liczba testów: 10
+- Testy zaliczone: 10
+- Testy niezaliczone: 0
+- Skuteczność zaliczenia testów: 100%
+- Czas wykonania: 161,85 ms
+
+## Wprowadzone poprawki
+
+- Zabezpieczenie przed przekroczeniem limitu miejsc.
+- Blokada podwójnego zapisu uczestnika.
+- Walidacja nieprawidłowego limitu miejsc.
+- Rozszerzenie zestawu testów z 7 do 10.
+
+## Uruchomienie testów
+
+Polecenie w terminalu:
+
+        node --test zapisy/zapisy.test.js
+
+Wszystkie 10 testów zakończyło się poprawnie.
+Testy wykonano lokalnie w środowisku Node.js.
+
 ## Autor
 
 Krystian Maciejak
