@@ -99,7 +99,7 @@ jakości oprogramowania.
 
 ## Potwierdzenie wyników testów
 
-![Wyniki 30 zaliczonych testów](wyniki-testow.png)
+![Wyniki 30 zaliczonych testów](wyniki-testow.png.png)
 
 Wszystkie 30 testów zaliczono poprawnie.
 Liczba niezaliczonych testów: 0.
