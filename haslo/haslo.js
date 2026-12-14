@@ -1,18 +1,29 @@
-// Sprawdzanie siły hasła.
+// Sprawdzanie wymagań dotyczących hasła.
 
 function sprawdzHaslo(h) {
-  var wynik = [];
-  if (h.length < 8) { wynik.push('Hasło musi mieć co najmniej 8 znaków.'); }
-  var d = false;
-  for (var i = 0; i < h.length; i++) { if (h[i] >= 'A' && h[i] <= 'Z') { d = true; } }
-  if (d == false) { wynik.push('Hasło musi zawierać wielką literę.'); }
-  var c = false;
-  for (var i = 0; i < h.length; i++) { if (h[i] >= '0' && h[i] <= '9') { c = true; } }
-  if (c == false) { wynik.push('Hasło musi zawierać cyfrę.'); }
-  var m = false;
-  for (var i = 0; i < h.length; i++) { if (h[i] >= 'a' && h[i] <= 'z') { m = true; } }
-  if (m == false) { wynik.push('Hasło musi zawierać małą literę.'); }
-  return wynik;
+    if (typeof h !== 'string') {
+        throw new Error('Hasło musi być tekstem.');
+    }
+
+    const wynik = [];
+
+    if (h.length < 8) {
+        wynik.push('Hasło musi mieć co najmniej 8 znaków.');
+    }
+
+    if (!/\p{Lu}/u.test(h)) {
+        wynik.push('Hasło musi zawierać wielką literę.');
+    }
+
+    if (!/[0-9]/.test(h)) {
+        wynik.push('Hasło musi zawierać cyfrę.');
+    }
+
+    if (!/\p{Ll}/u.test(h)) {
+        wynik.push('Hasło musi zawierać małą literę.');
+    }
+
+    return wynik;
 }
 
 module.exports = { sprawdzHaslo };
